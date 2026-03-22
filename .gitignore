@@ -1,0 +1,7 @@
+node_modules/
+dist/
+target/
+*.iml
+.idea/
+.DS_Store
+backend/src/main/resources/static/
